@@ -8,8 +8,8 @@
     "extensions": {
         "recommendations": [
             "redhat.vscode-yaml",
-            "ms-python.python",
-            "redhat.ansible",
+            "ms-python.python@2025.22.0",
+            "redhat.ansible@25.9.0",
             "redhat.vscode-openshift-connector",
             "ms-python.black-formatter",
             "sst-dev.opencode"
