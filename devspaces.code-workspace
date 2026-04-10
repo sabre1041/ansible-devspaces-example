@@ -46,7 +46,6 @@
         "terminal.integrated.scrollback": 10000,
         "openshiftToolkit.showWelcomePage": false,
         "openshiftToolkit.searchForToolsInPath": true,
-        "openshiftToolkit.execMaxBufferLength": 10,
-        "python.useEnvironmentsExtension": true
+        "openshiftToolkit.execMaxBufferLength": 10
     }
 }
